@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Joshi Pooja Store Reviews</title>
+<link rel="stylesheet" href="style1.css">
+</head>
+
+<body>
+
+<h1>🪔 JOSHI POOJA STORE 🪔</h1>
+<h2>Customer Review Page</h2>
+
+<div class="review-box">
+
+<form id="reviewForm">
+
+<label>Your Name</label><br>
+<input type="text" id="name" placeholder="Enter your name">
+
+<br>
+
+<label>Rating</label><br>
+
+<select id="rating">
+<option>⭐</option>
+<option>⭐⭐</option>
+<option>⭐⭐⭐</option>
+<option>⭐⭐⭐⭐</option>
+<option>⭐⭐⭐⭐⭐</option>
+</select>
+
+<br>
+
+<label>Your Review</label><br>
+<textarea id="rev" rows="4" placeholder="Write your review"></textarea>
+
+<br>
+
+<button type="submit">Submit Review</button>
+
+</form>
+
+</div>
+
+<a href="index.html" id="rh">← Back to Home</a>
+
+<script>
+
+
+
+document.getElementById("reviewForm").addEventListener("submit", function(event){
+
+event.preventDefault();
+
+let name = document.getElementById("name").value;
+let rating = document.getElementById("rating").value;
+let review = document.getElementById("rev").value;
+
+if(name=="" || review=="")
+{
+alert("Please fill all fields");
+}
+else
+{
+alert("Thank you  sir  for your review! visit again to joshi pooja store");
+}
+
+});
+
+</script>
+
+</body>
+</html>
